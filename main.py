@@ -47,7 +47,7 @@ MAX_ITEMS = int(os.getenv("MAX_ITEMS", "1"))            # 브리핑에 넣을 �
 TIMEOUT = 15
 OUTPUT_DIR = Path(__file__).parent / "briefings"
 
-LLM_PROVIDER = os.getenv("LLM_PROVIDER", "openai").strip().lower()  # openai | gemini
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "gemini").strip().lower()  # openai | gemini
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
