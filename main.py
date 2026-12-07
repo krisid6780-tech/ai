@@ -49,7 +49,7 @@ OUTPUT_DIR = Path(__file__).parent / "briefings"
 
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "gemini").strip().lower()  # openai | gemini
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.6-flash")
 
 # [나중에 보안 봇으로 바꿀 때 수정 위치 ①] 아래 FEEDS만 갈아 끼우면 보안 뉴스 봇이 된다.
 #   예: NVD CVE API(JSON) · CISA KEV(악용 중인 취약점) · GitHub Security Advisories
