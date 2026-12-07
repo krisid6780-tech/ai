@@ -42,14 +42,14 @@ FEEDS = [
     {"name": "한국경제 IT", "url": "https://www.hankyung.com/feed/it"},
 ]
 
-ITEMS_PER_FEED = int(os.getenv("ITEMS_PER_FEED", "3"))  # 피드당 몇 개까지 볼지
-MAX_ITEMS = int(os.getenv("MAX_ITEMS", "6"))            # 브리핑에 넣을 최대 기사 수
+ITEMS_PER_FEED = int(os.getenv("ITEMS_PER_FEED", "1"))  # 피드당 몇 개까지 볼지
+MAX_ITEMS = int(os.getenv("MAX_ITEMS", "1"))            # 브리핑에 넣을 최대 기사 수
 TIMEOUT = 15
 OUTPUT_DIR = Path(__file__).parent / "briefings"
 
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "openai").strip().lower()  # openai | gemini
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
 # [나중에 보안 봇으로 바꿀 때 수정 위치 ①] 아래 FEEDS만 갈아 끼우면 보안 뉴스 봇이 된다.
 #   예: NVD CVE API(JSON) · CISA KEV(악용 중인 취약점) · GitHub Security Advisories
